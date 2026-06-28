@@ -78,3 +78,90 @@ Your setup is considered complete when:
 * The virtual environment exists in the specified directory.
 * All required ML libraries are installed successfully.
 * The `requirements.txt` file has been generated using `pip freeze`.
+
+
+# Repository Structure
+
+```text
+MLOps-step-by-step/
+│
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── ROADMAP.md
+├── CHANGELOG.md
+│
+├── assets/
+│   ├── images/
+│   ├── diagrams/
+│   ├── logos/
+│   └── videos/
+│
+├── docs/
+│   ├── architecture/
+│   ├── setup-guides/
+│   ├── cheatsheets/
+│   ├── interview-preparation/
+│   ├── troubleshooting/
+│   └── glossary/
+│
+├── templates/
+│   ├── ml-project-template/
+│   ├── cookiecutter-template/
+│   ├── docker/
+│   ├── kubernetes/
+│   └── github-actions/
+│
+├── shared/
+│   ├── datasets/
+│   ├── notebooks/
+│   ├── configs/
+│   ├── scripts/
+│   ├── utilities/
+│   └── sample-models/
+│
+├── learning-path/
+│
+│   ├── 01-python-environment/
+│   │   ├── day-01-python-virtual-environment/
+│   │   ├── day-02-jupyterlab/
+│   │   ├── day-03-uv-lock/
+│   │   ├── day-04-ml-project-structure/
+│   │   ├── day-05-makefile/
+│   │   ├── day-06-code-quality/
+│   │   ├── day-07-python-package/
+│   │   ├── day-08-pre-commit/
+│   │   └── day-09-cookiecutter/
+│
+│   ├── 02-data-versioning-dvc/
+│
+│   ├── 03-experiment-tracking-mlflow/
+│
+│   ├── 04-model-development/
+│
+│   ├── 05-feature-store/
+│
+│   ├── 06-secrets-data-quality/
+│
+│   ├── 07-docker/
+│
+│   ├── 08-model-serving/
+│
+│   ├── 09-monitoring/
+│
+│   ├── 10-cicd/
+│
+│   ├── 11-workflow-orchestration/
+│
+│   ├── 12-kubernetes/
+│
+│   └── 13-capstone/
+│
+└── projects/
+    ├── fraud-detection/
+    ├── customer-churn/
+    ├── recommendation-engine/
+    └── house-price-prediction/
+```
+
